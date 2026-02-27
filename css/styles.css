@@ -1,0 +1,79 @@
+:root{
+    --gym-blue: #3498db;
+    --gym-yellow: #e2f10f;
+    --gym-red:#f10909;
+    --gym-gris:#343534;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    color: #000000;
+    background-color: #f8f9fa;
+}
+.navbar{
+    background-color: var(--gym-blue);
+
+}
+.navbar-brand img{
+    transition: transform 0.3s ease;
+    
+}
+
+.timeline-item{
+    border-left: 2.5px solid var(--gym-gris);
+    padding: 0 0 2rem 2rem;
+    position: relative;
+}
+
+.timeline-year{
+    font-weight: bold;
+    color: var(--gym-gris);
+    top: 100;
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background-color: var(--gym-red);
+    position: absolute;
+    left: -6px;   
+
+
+}
+
+.navbar-brand img{
+    transition: 0.2s ease;
+}
+
+.navbar-brand:hover img{
+    transform: scale(1.1) rotate(10deg);
+
+}
+
+.nav-link{
+    color: var(--gym-gris);
+    font-weight: 500;
+    position: relative;
+    padding: 5px 0;
+    transition: 0.2s;
+    margin: 0 10px;
+}
+.nav-link::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--gym-red);
+    transition: all 0.2s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+    width: 100%;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color:#f8f9fa;
+}
